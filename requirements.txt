@@ -1,0 +1,15 @@
+arviz
+astropy
+cloudpickle
+loky
+matplotlib
+numpy
+pandas
+plotly
+pymc
+pymc-experimental
+pymoo
+pytexit
+scikit-learn
+scipy
+sympy==1.9
